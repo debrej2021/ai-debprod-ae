@@ -1,4 +1,4 @@
-import RagAclSimulator from "@/components/RagAclSimulator";
+﻿import RagAclSimulator from "@/components/RagAclSimulator";
 import UaeCaseStudies from "@/components/UaeCaseStudies";
 import LeadershipTrackRecord from "@/components/LeadershipTrackRecord";
 import ThemeToggle from "@/components/ThemeToggle";
@@ -17,7 +17,7 @@ export default function HomePage() {
             <div>
               <div className="text-sm font-bold text-slate-900 dark:text-white">ai.debprod.ae</div>
               <div className="text-[11px] text-slate-500 dark:text-slate-400">
-                Debashis Mohapatra · UAE Leadership Hub
+                Debashis Mohapatra Â· UAE Leadership Hub
               </div>
             </div>
           </div>
@@ -101,7 +101,7 @@ export default function HomePage() {
         <LeadershipTrackRecord />
 
         <footer className="border-t border-amber-200/70 pt-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-          Debashis Mohapatra · Dubai / UAE Tech Leadership ·{" "}
+          Debashis Mohapatra Â· Dubai / UAE Tech Leadership Â·{" "}
           <a
             href="https://ai.debprod.ae"
             className="font-semibold text-slate-700 hover:underline dark:text-amber-300"
