@@ -1,4 +1,5 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
+import { headers } from "next/headers";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -17,11 +18,12 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  await headers();
   return (
     <html lang="en" suppressHydrationWarning>
       <body className="min-h-screen bg-[#FAF8F5] text-slate-900 antialiased transition-colors duration-200 selection:bg-amber-200 selection:text-slate-900 dark:bg-[#070B14] dark:text-slate-100">
