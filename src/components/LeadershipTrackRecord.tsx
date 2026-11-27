@@ -29,12 +29,15 @@ const MILESTONES = [
 
 export default function LeadershipTrackRecord() {
   return (
-    <section className="space-y-4">
+    <section id="track-record" className="space-y-4">
       <div>
-        <h2 className="text-xl font-bold tracking-tight text-slate-900">
+        <span className="text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+          Leadership &amp; Delivery
+        </span>
+        <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
           Executive &amp; Engineering Track Record
         </h2>
-        <p className="mt-1 text-sm text-slate-600">
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
           17+ years bridging hands-on Principal AI/Cloud architecture with large-scale engineering leadership.
         </p>
       </div>
@@ -44,15 +47,17 @@ export default function LeadershipTrackRecord() {
           return (
             <div
               key={item.role}
-              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+              className="rounded-2xl border border-amber-200/70 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90"
             >
               <div className="flex items-center gap-2.5">
-                <div className="rounded-lg bg-slate-900 p-2 text-amber-400">
+                <div className="rounded-lg bg-slate-900 p-2 text-amber-400 dark:bg-amber-400/15 dark:text-amber-300">
                   <Icon className="h-4 w-4" />
                 </div>
-                <h3 className="text-sm font-bold text-slate-900">{item.role}</h3>
+                <h3 className="text-sm font-bold text-slate-900 dark:text-white">{item.role}</h3>
               </div>
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.impact}</p>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                {item.impact}
+              </p>
             </div>
           );
         })}
