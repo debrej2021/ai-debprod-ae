@@ -1,16 +1,6 @@
-import { ArrowUpRight, Globe2, ShieldAlert } from "lucide-react";
+﻿import { ArrowUpRight, Cpu, ShieldAlert } from "lucide-react";
 
 const CASE_STUDIES = [
-  {
-    badge: "UAE EdTech & Marketplace · Live Production",
-    title: "PrepCo Hub — Bilingual (EN/AR RTL) 7-Emirate Course Platform",
-    summary:
-      "Architected a UAE-focused bilingual course aggregator with an English/Arabic RTL interface, 7-Emirate provider filtering, and a stored-credit customer wallet design built around automated UAE 5% VAT compliance.",
-    stack: ["Next.js / Vercel", "EN/عربي RTL", "7-Emirate Filtering", "UAE VAT Wallet", "nic.ae DNS"],
-    href: "https://prepco-hub-v2-final-lake.vercel.app/",
-    linkLabel: "Visit PrepCo Hub",
-    icon: Globe2,
-  },
   {
     badge: "UAE Enterprise AI · Reference Architecture",
     title: "Pre-Filtered Hybrid RAG-ACL for Regulated Multi-Tenant Orgs",
@@ -20,6 +10,16 @@ const CASE_STUDIES = [
     href: "https://github.com/debrej2021/enterprise-hybrid-rag-acl",
     linkLabel: "Inspect Architecture Repo",
     icon: ShieldAlert,
+  },
+  {
+    badge: "Production AI & Cloud · Open Case Study",
+    title: "Enterprise AI, PyTorch & Cloud Data Lake Pipelines",
+    summary:
+      "Production-grade Python and PyTorch AI workflows paired with AWS/Azure Cloud Data Lakes and ERP transaction integrations—built for regulated enterprises scaling from prototype to multi-region delivery.",
+    stack: ["Python / PyTorch", "AWS & Azure", "ERP Integrations", "Data Lakes", ".NET 10 / C#"],
+    href: "https://github.com/debrej2021/Strongest_AI_Py",
+    linkLabel: "View Strongest_AI_Py Repo",
+    icon: Cpu,
   },
 ];
 
@@ -36,7 +36,7 @@ export default function UaeCaseStudies() {
           </h2>
         </div>
         <p className="text-sm text-slate-600 dark:text-slate-400">
-          Built for UAE bilingual UX, VAT compliance, and PDPL data governance.
+          Built for UAE PDPL governance, multi-tenant Cloud, and enterprise AI delivery.
         </p>
       </div>
 
